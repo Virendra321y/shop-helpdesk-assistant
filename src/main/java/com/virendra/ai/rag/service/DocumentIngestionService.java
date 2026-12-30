@@ -21,7 +21,7 @@ import org.springframework.stereotype.Service;
 @ConditionalOnProperty(
         name = "shop.helpdesk.ingestion.enabled",
         havingValue = "true",
-        matchIfMissing = true
+        matchIfMissing = false
 )
 public class DocumentIngestionService implements ApplicationRunner {
 
