@@ -1,0 +1,3 @@
+Return policy placeholder.
+
+Replace this file with the actual shop return policy before using RAG.
